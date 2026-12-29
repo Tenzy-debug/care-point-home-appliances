@@ -1,0 +1,448 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: white;
+    color: #222;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 6%;
+    background: white;
+    box-shadow: 0 2px 10px #00000015;
+}
+
+.navbar img {
+    width: 100px;
+    display: block;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #075b9b;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #76b82a;
+}
+
+.book-btn {
+    background: #76b82a;
+    color: white !important;
+    padding: 14px 22px;
+    border-radius: 8px;
+}
+
+.book-btn:hover {
+    background: #075b9b;
+}
+
+/* HOMEPAGE */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 60px 8%;
+    background: linear-gradient(
+        120deg,
+        #eef7ff,
+        #f4ffe8
+    );
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 700px;
+}
+
+.hero-tag {
+    color: #76b82a;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    color: #075b9b;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-content p:not(.hero-tag) {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #76b82a;
+    color: white;
+    padding: 18px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #075b9b;
+    transform: translateY(-3px);
+}
+
+/* HOMEPAGE IMAGE */
+
+.hero-image {
+    flex: 1;
+    min-width: 0;
+    max-width: 550px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px #00000020;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.services h2,
+.why-us h2,
+.team h2,
+.booking h2,
+.contact h2 {
+    font-size: 40px;
+    color: #075b9b;
+    margin-bottom: 15px;
+}
+
+.services > p,
+.why-us > p,
+.team > p,
+.booking > p,
+.contact > p {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    flex: 1 1 220px;
+    padding: 35px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: white;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.service-card h3 {
+    color: #075b9b;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.service-card:hover {
+    border-color: #76b82a;
+    transform: translateY(-5px);
+}
+
+/* WHY CHOOSE US */
+
+.why-us {
+    background: #f4f8fb;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.why-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000014;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-10px);
+}
+
+.why-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    color: #075b9b;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* TEAM */
+
+.team {
+    padding: 80px 8%;
+    background: #eef7ff;
+    text-align: center;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.team-card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.team-photo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #ddd;
+    display: grid;
+    place-items: center;
+    color: #555;
+}
+
+.team-card h3 {
+    color: #075b9b;
+    margin-bottom: 10px;
+}
+
+.team-card p {
+    color: #555;
+}
+
+/* BOOKING */
+
+.booking {
+    padding: 80px 8%;
+    text-align: center;
+    background: #f4ffe8;
+}
+
+.booking form {
+    max-width: 500px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 4px 20px #00000010;
+}
+
+.booking label {
+    display: block;
+    color: #075b9b;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.booking input,
+.booking textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.booking input:focus,
+.booking textarea:focus {
+    outline: 2px solid #76b82a;
+    border-color: #76b82a;
+}
+
+.booking textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.booking button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #76b82a;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.booking button:hover {
+    background: #075b9b;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.contact a {
+    display: inline-block;
+    background: #76b82a;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact a:hover {
+    background: #075b9b;
+}
+
+/* FOOTER */
+
+footer {
+    background: #075b9b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .why-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 70px 6%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p:not(.hero-tag) {
+        font-size: 17px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .services h2,
+    .why-us h2,
+    .team h2,
+    .booking h2,
+    .contact h2 {
+        font-size: 32px;
+    }
+
+    .booking form {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .why-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
